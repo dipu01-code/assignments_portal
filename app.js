@@ -103,7 +103,7 @@ app.get('/assignments', async (req, res) => {
             errorMessage: 'Server Band Ha Sir'
         });
     }
-}); 
+});
 
 app.listen(PORT, () => {
     console.log('Welcome to the server Null Vector');
