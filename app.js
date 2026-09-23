@@ -78,7 +78,7 @@ app.delete('/assignments/:id', async(req, res) => {
                 errorMessage: 'Assignments Not Found'
             });
         }
-        res.status(200).json(result.rows[0])
+        res.status(200).json({message: 'Assignment deleted successfully', asignments: result.rows[0]});
     }catch(err){
         console.log(err.message)
         res.status(500).json({
